@@ -1,0 +1,161 @@
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #f7f8fa;
+}
+
+header {
+  background-color: #004c3f;
+  color: #fff;
+  padding: 15px 25px;
+  display: flex;
+
+  .logo {
+  font-size: 1.5;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 6px;
+  
+}
+
+.navbar ul li a:hover{
+  background-color: #00b894;
+}
+
+.hero {
+  background-image: url(https://tse2.mm.bing.net/th/id/OIP.HTyFg-reP9GMix0C-41FAAHaEJ?rs=1&pid=ImgDetMain&o=7&rm=3);
+  
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.1em;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #00b894;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.btn:hover {
+  background-color: #019e7b;
+}
+.column:hover{
+  background-color: #fff;
+}
+
+   .services {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      padding: 60px 20px;
+    }
+
+    .service-card {
+      background-color: white;
+      border-radius: 10px;
+      padding: 25px;
+     text-align: center;
+      
+    }
+
+    .service-card:hover {
+      color: lightblue;
+    }
+
+    .service-card h3 {
+      color: #004c3f;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: #555;
+      font-size: 15px;
+  
+   .about-intro {
+  display: grid;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 60px 20px;
+  justify-content: center;
+}
+.about-text:hover{
+  color: lightblue;
+}
+
+.about-text {
+  border-radius: 10px;
+  padding: 25px;
+  max-width: 500px;
+  
+}
+.contact-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+}
+
+.contact-form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 450px;
+  
+}
+
+footer {
+  background-color: #004c3f;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #00b894;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 768px) {
+  .content,
+  .about-intro,
+  .contact-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-card {
+    max-width: 100%;
+  }
+
+  .contact-form,
+  .company-info {
+    width: 100%;
+  }
+}
